@@ -1,0 +1,139 @@
+{
+  "admins": [
+    {
+      "id": 1,
+      "username": "admin",
+      "passwordHash": "$2b$10$9A6Q9mItH9X9PvheppIqu.cKzNQ8mFyhgK9DBajZgSs41mOBIRrY6",
+      "name": "Administrator PA Cimahi",
+      "role": "admin"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-26",
+      "isOpen": false,
+      "quota": 50,
+      "note": "Akhir Pekan (Tutup)"
+    },
+    {
+      "date": "2026-12-27",
+      "isOpen": false,
+      "quota": 50,
+      "note": "Akhir Pekan (Tutup)"
+    },
+    {
+      "date": "2026-12-28",
+      "isOpen": true,
+      "quota": 50,
+      "note": "Pelayanan PTSP Reguler (08.00 - 16.00 WIB)"
+    },
+    {
+      "date": "2026-12-29",
+      "isOpen": true,
+      "quota": 50,
+      "note": "Pelayanan PTSP Reguler (08.00 - 16.00 WIB)"
+    },
+    {
+      "date": "2026-12-30",
+      "isOpen": true,
+      "quota": 50,
+      "note": "Pelayanan PTSP Reguler (08.00 - 16.00 WIB)"
+    },
+    {
+      "date": "2026-12-31",
+      "isOpen": true,
+      "quota": 50,
+      "note": "Pelayanan PTSP Reguler (08.00 - 16.00 WIB)"
+    },
+    {
+      "date": "2027-01-01",
+      "isOpen": true,
+      "quota": 50,
+      "note": "Pelayanan PTSP Reguler (08.00 - 16.00 WIB)"
+    },
+    {
+      "date": "2027-01-02",
+      "isOpen": false,
+      "quota": 50,
+      "note": "Akhir Pekan (Tutup)"
+    },
+    {
+      "date": "2027-01-03",
+      "isOpen": false,
+      "quota": 50,
+      "note": "Akhir Pekan (Tutup)"
+    },
+    {
+      "date": "2027-01-04",
+      "isOpen": true,
+      "quota": 50,
+      "note": "Pelayanan PTSP Reguler (08.00 - 16.00 WIB)"
+    },
+    {
+      "date": "2027-01-05",
+      "isOpen": true,
+      "quota": 50,
+      "note": "Pelayanan PTSP Reguler (08.00 - 16.00 WIB)"
+    },
+    {
+      "date": "2027-01-06",
+      "isOpen": true,
+      "quota": 50,
+      "note": "Pelayanan PTSP Reguler (08.00 - 16.00 WIB)"
+    },
+    {
+      "date": "2027-01-07",
+      "isOpen": true,
+      "quota": 50,
+      "note": "Pelayanan PTSP Reguler (08.00 - 16.00 WIB)"
+    },
+    {
+      "date": "2027-01-08",
+      "isOpen": true,
+      "quota": 50,
+      "note": "Pelayanan PTSP Reguler (08.00 - 16.00 WIB)"
+    }
+  ],
+  "tickets": [
+    {
+      "id": 1,
+      "ticketNumber": "TKT-20261228-001",
+      "date": "2026-12-28",
+      "fullName": "asdas",
+      "phone": "242412",
+      "nik": "314314134",
+      "serviceType": "Pengambilan Produk Pengadilan (Akta Cerai / Salinan Putusan)",
+      "notes": "sdadsadsa",
+      "status": "dipanggil",
+      "createdAt": "2026-12-26T15:04:33.973Z",
+      "updatedAt": "2026-12-26T15:05:19.832Z"
+    },
+    {
+      "id": 2,
+      "ticketNumber": "TKT-20261228-002",
+      "date": "2026-12-28",
+      "fullName": "aaaa",
+      "phone": "11111",
+      "nik": "111111",
+      "serviceType": "Pendaftaran Perkara Baru",
+      "notes": "",
+      "status": "selesai",
+      "createdAt": "2026-12-26T15:30:30.379Z",
+      "updatedAt": "2026-12-26T15:31:26.484Z"
+    },
+    {
+      "id": 3,
+      "ticketNumber": "TKT-20261228-003",
+      "date": "2026-12-28",
+      "fullName": "bbbb",
+      "phone": "2222",
+      "nik": "2222",
+      "serviceType": "Pengadilan Produk",
+      "notes": "",
+      "status": "menunggu",
+      "createdAt": "2026-12-26T15:30:48.743Z",
+      "updatedAt": "2026-12-26T15:30:48.743Z"
+    }
+  ],
+  "nextTicketId": 4
+}
